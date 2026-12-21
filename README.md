@@ -10,15 +10,13 @@
 
 # ☘︎ hello, i'm Nyashia Carrington
 
-**software engineering student · lifelong learner · curious mind**
-
-*building things, exploring ideas, and growing one commit at a time.*
+**software engineering student**
 
 </div>
 
 <!-- ABOUT ME -->
 
-### 🌱 a little about me
+###  a little about me
 
 I'm a software engineering student with a curiosity for how things work and a love for learning new things.
 
@@ -26,7 +24,7 @@ I'm a software engineering student with a curiosity for how things work and a lo
 -  Exploring backend and full-stack development
 -  Interested in creative problem-solving and new perspectives
 
-### 🪴 things i work with
+###  things i work with
 
 ![Java](https://img.shields.io/badge/Java-87977A?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-C9B99F?style=flat-square&logo=javascript&logoColor=403B35)
@@ -44,16 +42,6 @@ I'm a software engineering student with a curiosity for how things work and a lo
 **StudHub** — a collaborative study platform designed to help students connect, study together, and stay accountable.
 
 **Research Mate** — a research paper assistant exploring paper discovery and AI-powered summarisation.
-
-### 📊 my github garden
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.shion.dev/api?username=Nyashia&show_icons=true&hide_border=true&bg_color=F5F1E8&title_color=52634D&text_color=403B35&icon_color=87977A&include_all_commits=true" alt="GitHub stats"/>
-
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Nyashia&layout=compact&hide_border=true&bg_color=F5F1E8&title_color=52634D&text_color=403B35" alt="Most used languages"/>
-
-</div>
 
 ###  let's connect
 
